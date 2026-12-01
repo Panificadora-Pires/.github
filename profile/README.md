@@ -17,6 +17,17 @@ Projeto Integrador do Curso Técnico em Informática Integrado ao Ensino Médio 
 
 ---
 
+## Contas de teste
+
+Para os professores avaliarem cada perfil, com e-mail já confirmado. Funcionam no site publicado (https://panificadora-pires.vercel.app) e, em ambiente local, depois de `pdm run seed_dados` no backend (só com `DEBUG=True`).
+
+| Perfil | E-mail | Senha | O que acessa |
+|---|---|---|---|
+| Administrador | `admin@cantina.ifc.edu.br` | `senha123` | Painel, fila de pedidos, catálogo, promoções, relatórios e usuários |
+| Aluno | `joao@aluno.ifc.edu.br` | `senha123` | Cardápio, carrinho, pagamento, pedidos com QR Code, chat, favoritos e perfil |
+
+---
+
 ## 1. Desenvolvimento
 
 ### 1.1 Modelo de sistema escolhido
