@@ -23,7 +23,7 @@ Para os professores avaliarem cada perfil, com e-mail já confirmado. Funcionam 
 
 | Perfil | E-mail | Senha | O que acessa |
 |---|---|---|---|
-| Administrador | `admin@cantina.ifc.edu.br` | `senha123` | Painel, fila de pedidos, catálogo, promoções, relatórios e usuários |
+| Administrador | `admin.teste@cantina.ifc.edu.br` | `senha123` | Painel, fila de pedidos, catálogo, promoções, relatórios e usuários |
 | Aluno | `joao@aluno.ifc.edu.br` | `senha123` | Cardápio, carrinho, pagamento, pedidos com QR Code, chat, favoritos e perfil |
 
 ---
